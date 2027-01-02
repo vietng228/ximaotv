@@ -1,1 +1,1 @@
-{"versionCode": 115, "versionName": "1.0.15", "apkUrl": "https://raw.githubusercontent.com/vietng228/ximaotv/main/ZeroUI.apk?v=115", "notes": "Zero 1.0.15.\nSửa phím cài đặt nhanh trên remote: bảng hiện lên không còn bị văng.\nHiện tên và số điện thoại cửa hàng ở góc phải màn hình chính (nhập khi cài bằng VXM Installer)."}
+{"versionCode": 116, "versionName": "1.0.16", "apkUrl": "https://raw.githubusercontent.com/vietng228/ximaotv/main/ZeroUI.apk?v=116", "notes": "Zero 1.0.16.\nSửa giọng nói không hoạt động trên Android 9, 10, 11 dù đã cấp quyền."}

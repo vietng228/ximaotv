@@ -1,1 +1,1 @@
-{"versionCode": 116, "versionName": "1.0.16", "apkUrl": "https://raw.githubusercontent.com/vietng228/ximaotv/main/ZeroUI.apk?v=116", "notes": "Zero 1.0.16.\nSửa giọng nói không hoạt động trên Android 9, 10, 11 dù đã cấp quyền."}
+{"versionCode": 117, "versionName": "1.0.17", "apkUrl": "https://raw.githubusercontent.com/vietng228/ximaotv/main/ZeroUI.apk?v=117", "notes": "Zero 1.0.17.\nSửa lỗi không cấp được quyền khi cài mới trên Android 11.\nGiọng nói tự chạy lại sau khi Zero bị buộc dừng."}
